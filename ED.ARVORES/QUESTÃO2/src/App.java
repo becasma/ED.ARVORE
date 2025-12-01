@@ -1,0 +1,1 @@
+ [2, 5, 11, 6, 7, 4, 9, 5, 2] O QUINTO ELEMENTO É O 7

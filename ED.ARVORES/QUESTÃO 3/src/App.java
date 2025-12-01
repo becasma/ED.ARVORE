@@ -1,0 +1,1 @@
+//No percurso pré-ordem O PRIMEIRO ELEMENTO É 2
